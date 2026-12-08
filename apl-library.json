@@ -1,0 +1,20 @@
+{
+  "name": "ahk",
+  "package": "ahk",
+  "version": "1.0.0",
+  "title": "مكتبة ahk — مكتبة ahk للغة APL للغة APL",
+  "description": "مكتبة ahk للغة APL. كلمات عربية للغة APL تلف حزمة ahk.",
+  "entry": "ahk_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "ahk"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ahk"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ahk"
+}
