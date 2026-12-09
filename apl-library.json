@@ -3,7 +3,7 @@
  "package": "ahk",
  "version": "1.0.0",
  "title": "مكتبة ahk للغة APL",
- "description": "مكتبة ahk للغة APL. كلمات عربية للغة APL تلف حزمة ahk.",
+ "description": "كتابة سكربتات AutoHotkey بأسماء عربية: التوجيهات وإعداداتها.",
  "entry": "ahk_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
